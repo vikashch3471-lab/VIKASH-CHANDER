@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">VICKY AI</string>
+    <string name="accessibility_service_label">VICKY Phone Control</string>
+    <string name="avy_accessibility_description">VICKY uses Accessibility only after you enable it, to read visible UI controls and perform voice-requested actions in supported apps such as scrolling. It does not bypass app security or control banking and payment apps.</string>
+</resources>
